@@ -1,4 +1,4 @@
-# tailorboys_concept# Tailorboys
+# tailorboys #
 
 Storefront prototype for Tailorboys, a South African wordmark clothing brand. The site is one page: shop, product details, bag, checkout, contact, and the policy pages.
 
